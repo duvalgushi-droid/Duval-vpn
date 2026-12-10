@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DUVAL VPN</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 30px 20px;
+  background: #111b2e;
+  border-radius: 20px;
+  box-shadow: 0 0 25px #00bfff22;
+}
+
+.shield {
+  font-size: 70px;
+}
+
+h1 {
+  color: #00d4ff;
+  letter-spacing: 2px;
+}
+
+p {
+  color: #b8c5d9;
+  line-height: 1.6;
+}
+
+button {
+  background: #00bfff;
+  color: #07111f;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+#status {
+  color: #00d4ff;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="shield">🛡️</div>
+
+  <h1>DUVAL VPN</h1>
+
+  <p>Votre sécurité, notre priorité.</p>
+
+  <p>Une connexion privée pour naviguer en toute tranquillité.</p>
+
+  <button onclick="connectVPN()">
+    CONNECTER
+  </button>
+
+  <p id="status">Statut : Déconnecté</p>
+
+  <p>Version 1.0</p>
+
+</div>
+
+<script>
+function connectVPN() {
+  document.getElementById("status").innerText =
+    "Interface de démonstration - VPN non connecté";
+}
+</script>
+
+</body>
+</html>
